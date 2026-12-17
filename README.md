@@ -115,4 +115,4 @@ flowchart LR
 
 ## 7. Pendientes / limitaciones conocidas
 
-(Completar antes de entregar: el documento pide especificar aquí cualquier cosa que falte o no funcione en BD, backend o frontend.)
+Actualmente el sistema se encuentra en funcionamiento de prueba sin considerar cuestiones productivas, por lo que podria diferir en funcionamiento real en el del despliegue en ambientes de alta demanda. 
